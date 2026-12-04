@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/sevantory-logo-dark.svg">
-    <img src="assets/sevantory-logo.svg" alt="Sevantory">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sevantory-logo-animated-dark.svg">
+    <img src="assets/sevantory-logo-animated.svg" alt="Sevantory">
   </picture>
 </p>
 
