@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 108" width="854" height="108" role="img" aria-label="Sevantory">
+  <title>Sevantory</title>
+  <style>
+    .d{animation:draw var(--t) cubic-bezier(.45,0,.25,1) var(--d) backwards}
+    @keyframes draw{from{stroke-dasharray:1 2;stroke-dashoffset:1.05}to{stroke-dasharray:1 2;stroke-dashoffset:0}}
+    .p{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.34,1.56,.64,1) var(--d) backwards}
+    @keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+    .r{transform-box:view-box;transform-origin:614.1px 54.6px;animation:seg .55s cubic-bezier(.22,1,.36,1) var(--d) backwards}
+    @keyframes seg{from{opacity:0;transform:rotate(-60deg)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.d,.p,.r{animation:none}}
+  </style>
+  <mask id="rbowl">
+    <path class="d" style="--d:1.48s;--t:0.45s" d="M696.8 13.1H732.6C741.3 13.1 752.6 23.2 752.6 36.8C752.6 50.4 741.3 60.5 732.6 60.5H696.8" pathLength="1" fill="none" stroke="#fff" stroke-width="27" stroke-linecap="round"/>
+  </mask>
+  <g fill="none" stroke="#6ba5a4" stroke-width="19" stroke-linecap="round" stroke-linejoin="round">
+    <path class="d" style="--d:0s;--t:0.75s" d="M62.9 20.6C60.6 17.6 52.1 10.1 38 10.1C21 10.1 11.4 19.7 11.4 31.1C11.4 55.6 66.7 50.9 66.7 78.6C66.7 89.5 57.9 97.8 43.5 97.8C39.7 97.8 37.7 97.2 34.8 96.5" pathLength="1" stroke-width="18.2"/>
+    <path class="d" style="--d:0.18s;--t:0.6s" d="M128.8 13.2H109.2V94.9H158" pathLength="1"/>
+    <path class="d" style="--d:0.52s;--t:0.3s" d="M109.2 53.9H152.5" pathLength="1" stroke-width="18.2"/>
+    <path class="d" style="--d:0.36s;--t:0.6s" d="M185.1 13.2L220.9 94.9L245.2 39.5" pathLength="1"/>
+    <path class="d" style="--d:0.54s;--t:0.6s" d="M273 94.9L311.8 13.2L339 70.3" pathLength="1"/>
+    <path class="d" style="--d:0.98s;--t:0.3s" d="M339 71.5H284" pathLength="1" stroke-width="16.5"/>
+    <path class="d" style="--d:0.72s;--t:0.3s" d="M386.9 94.9V13.2" pathLength="1"/>
+    <path class="d" style="--d:0.94s;--t:0.35s" d="M386.6 13.5L455.6 94.6" pathLength="1" stroke-width="18"/>
+    <path class="d" style="--d:1.2s;--t:0.25s" d="M455.2 94.9V41.9" pathLength="1"/>
+    <path class="d" style="--d:0.9s;--t:0.55s" d="M488.8 13.2H519.1V94.9" pathLength="1"/>
+    <path class="d" style="--d:1.26s;--t:0.3s" d="M696.8 94.9V13.2" pathLength="1"/>
+    <path class="d" style="--d:1.44s;--t:0.5s" d="M782.8 13.2L813.5 61.4V94.9" pathLength="1"/>
+    <path class="d" style="--d:1.78s;--t:0.25s" d="M813.5 61.4L828.7 37.5" pathLength="1"/>
+    <path class="d" style="--d:1.86s;--t:0.18s" d="M739.3 60.8V70.8" pathLength="1"/>
+  </g>
+  <path d="M696.8 3.7H730.7C733.7 3.7 761.6 6 761.6 36.6C761.6 60.8 738.5 69.1 735.3 69.1H696.8ZM696.8 22.3H728.3C732 22.3 742.4 23.6 742.4 37.1C742.4 51.3 731 52.5 728 52.5H696.8Z" fill="#6ba5a4" fill-rule="evenodd" mask="url(#rbowl)"/>
+  <g fill="#a9dfd7">
+    <path class="r" style="--d:1.08s" d="M615.3 1.6A53 53 0 0 1 664.1 37.1L650.8 41.4A39 39 0 0 0 615.3 15.6Z"/>
+    <path class="r" style="--d:1.15s" d="M664.8 39.3A53 53 0 0 1 646.2 96.7L638 85.4A39 39 0 0 0 651.5 43.6Z"/>
+    <path class="r" style="--d:1.22s" d="M644.3 98.1A53 53 0 0 1 583.9 98.1L592.1 86.8A39 39 0 0 0 636.1 86.8Z"/>
+    <path class="r" style="--d:1.29s" d="M582 96.7A53 53 0 0 1 563.4 39.3L576.6 43.6A39 39 0 0 0 590.2 85.4Z"/>
+    <path class="r" style="--d:1.36s" d="M564.1 37.1A53 53 0 0 1 612.9 1.6L612.9 15.6A39 39 0 0 0 577.4 41.4Z"/>
+  </g>
+  <g fill="#b5e7dd">
+    <circle class="p" style="--d:0.82s" cx="157.6" cy="13.2" r="9.5"/>
+    <circle class="p" style="--d:0.95s" cx="256.6" cy="13.2" r="9.5"/>
+    <circle class="p" style="--d:1.4s" cx="455.3" cy="13.2" r="9.5"/>
+    <circle class="p" style="--d:1.42s" cx="549.5" cy="13.2" r="9.5"/>
+    <circle class="p" style="--d:2s" cx="844.1" cy="13.2" r="9.5"/>
+    <circle class="p" style="--d:0.7s" cx="10" cy="84" r="9.5"/>
+    <circle class="p" style="--d:1.22s" cx="350.6" cy="94.9" r="9.5"/>
+    <circle class="p" style="--d:2s" cx="755.1" cy="94.9" r="9.5"/>
+  </g>
+</svg>
