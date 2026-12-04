@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/4edb0abf-8346-466a-9a79-3bcd2b49e3d4)
+![Sevantory](assets/sevantory-logo.svg)
 
 # 🌟 Hello World, I'm Hongpei(Sevan) Li
 ### I'm a PhD student at Northwestern IEMS
