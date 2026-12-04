@@ -1,4 +1,9 @@
-![Sevantory](assets/sevantory-logo.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sevantory-logo-dark.svg">
+    <img src="assets/sevantory-logo.svg" alt="Sevantory">
+  </picture>
+</p>
 
 # 🌟 Hello World, I'm Hongpei(Sevan) Li
 ### I'm a PhD student at Northwestern IEMS
